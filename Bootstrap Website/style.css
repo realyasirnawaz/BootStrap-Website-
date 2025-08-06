@@ -1,0 +1,411 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+*::before,
+*::after{
+-webkit-box-sizing: border-box;
+-moz-box-sizing: border-box;
+box-sizing: border-box;
+ padding: 0;
+    margin: 0;
+text-decoration: none;
+outline: none;
+}
+body,
+html {
+  font-size: 10px;
+  font-weight: 600;
+  
+  scroll-behavior: smooth;
+  line-height: 1.5;
+
+}
+h1 {
+    font-size: 9rem;
+    line-height: 1.4;
+    font-weight: 600;
+}
+h2{
+   font-size: 4.7rem;
+    line-height: 1.4;
+    font-weight: 600;
+    display:inline-block;
+    text-transform: capitalize;
+    line-height: 1.2;
+    margin-bottom: 2rem;
+  }
+  h3{
+    font-size: 3.1rem;
+    line-height: 1.2;
+    font-weight: 700;  
+  }
+h4{
+  font-size: 2.5rem;
+    line-height: 1;
+    font-weight: 700;
+}
+h5{
+  font-size: 1.8rem;
+    line-height: 1;
+    font-weight: 600;
+}
+p{
+  font-size: 1.6rem;
+    line-height: 1.6;
+   margin-top: 1rem;
+}
+ul{
+  padding: 0;
+    margin: 0;
+    list-style: none;
+}
+a,
+a:active,
+a:hover,
+a:focus,
+button{
+  text-decoration: none;
+  outline: none;
+}
+li{
+  color: white ;
+}
+.main-btn{
+  position: relative;
+  color: white;
+  background:linear-gradient(to right, #0f7404 , #5cb917 );
+  z-index: 1;
+  overflow: hidden;
+  border: 0.2rem solid;
+  border-radius:305rem ;
+  text-transform: uppercase;
+  padding: 1rem 3.5rem;
+  font-weight: 600;
+  font-size: 1.8rem;
+  margin: top 1.5rem;
+  letter-spacing: 0.2rem;
+    }
+    .main-btn:hover{
+      background: white;
+      color:  #5cb917;
+      border: 0.2rem solid #5cb917;
+    }
+    section{
+      padding: 5rem 0;
+    }
+    .section-title{
+      font-size: 4rem;
+      font-weight: 600;
+      text-transform: capitalize;
+      margin-bottom: 2rem;
+    }
+    .section-subtitle{
+          font-size: 1.6rem;
+          font-weight: 400;
+          max-width: 40%;
+          margin: auto;
+          margin-bottom: 1.5rem;
+        }
+        .about .banner_section,
+        .product .banner_section,
+        .gallery  .banner_section,
+        .contact  .banner_section{
+          background: url(./banner-slide/top-banner.jpg);
+          background-repeat: no-repeat;
+          background-size: cover;
+          background-position: center;
+          padding-top: 17rem;
+          padding-bottom: 10rem ;
+          min-height: auto
+        }
+        .header{
+          position: absolute;
+          width: 100%;
+          top: 2rem;
+          left: 0;
+          z-index: 2;
+        }
+        .header .navbar{
+
+          background: url(./header-bg.png);
+           background-repeat: no-repeat;
+          background-size: contain;
+          background-position: center;
+          padding: 2rem 5rem  ;
+        }
+        .header .navbar-brand{
+           width: 7.5rem;
+           margin-top:-0.1rem;
+        }
+        
+        .header  .navbar-nav .nav-link{
+          color: white;
+          text-transform: uppercase;
+          font-size: 1.6rem;
+          font-weight: 600;
+          padding: 0.5rem 2rem;
+          margin: 0 0.2rem;
+      
+        }
+         .header  .navbar-nav .nav-link:hover,
+          .header  .navbar-nav .nav-link:active{
+            color: #5cb917;
+          }
+            .header .navbar-toggler{
+              color: white;
+              font-size: 2rem;
+              height: 2.7rem;
+              padding: 0;
+            }
+ .header .header_right span{
+  color: #5cb917;
+  display: block;
+  font-weight: 800;
+ font-size: 1.4rem;
+ margin-right: 1rem;
+
+}
+    .header .header_right .phone_no{
+  color: white;
+  font-weight: 1.6rem;
+}
+
+/* #fullnav{
+  width: 100%;
+  height: 800px;
+  background: url(./banner-slide/Banner-1.jpg);
+} */
+
+
+
+.text-section{
+    padding-left: 200px;
+    padding-top: 250px;
+   
+}
+    
+    .Organictext{
+      font-weight: 700;
+      font-size: 70px;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+
+
+     .newhthree{
+      width: 380px;
+      height: 40px;
+      background-color:rgb(1, 51, 1);
+      font-weight: 600;
+      color: white;
+     }
+
+.hero-btn{
+  margin-top: 20px;
+}
+
+
+.caption{
+  color: black;
+}
+
+
+
+.banner_section {
+    background: url('./banner-slide/Banner-1.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 90vh;
+}
+
+.banner_section .carousel-item {
+    padding: 3rem 0;
+    height: 90vh;
+}
+
+.banner_section .carousel-caption {
+    top: 30%;
+    bottom: 0;
+    left: 3%;
+    right: 0;
+    text-align: left;
+    width: 100%;
+}
+
+.banner_section .carousel-caption h3 {
+    padding: 1px 2px ;
+    background-color: var(--dark-color);
+    display: inline;
+}
+
+.banner_section .carousel-caption p {
+    max-width: 40rem;
+    margin-bottom: 2rem;
+}
+
+
+
+.cards{
+  margin-top: 100px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.Supporttext{
+  padding-top: 50px;
+}
+
+
+
+
+
+.Supportcard{
+  width: 300px;
+  padding: 50px 50px ;
+  color: white;
+   background-color:#0f7404;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  border-radius: 30px;
+}
+
+
+
+.supporticon{
+  font-size: 70px;
+  color: white;
+}
+.row{
+  display: flex;
+  gap: 20px;
+}
+
+
+
+
+.landing-about-section{
+  background-image: url(./about/about-banner.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 80px 0 ;
+  margin-top: 80px;
+
+}
+  
+.landing-about-section p{
+  margin-bottom: 24px;
+}
+.Landing-product-section{
+  margin-top: 100px;
+}
+.Landing-product-section .product-card{
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  border: 4px solid #e2f5de;
+  padding: 25px 15px;
+  transition: all 0.3s;
+}
+.Landing-product-section .product-card .product-img{
+  margin-top: 80px;
+  text-align: center;
+}
+
+.Landing-product-section .product-card h3{
+  color: #061738;
+}
+
+
+.cards-section{
+  margin-top: 100px;
+  border: none;
+}
+
+.card-section {
+  margin-top: 100px;
+   border: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:767px){
+  body{
+    font-size: 8px;
+  }
+  .section-subtitle{
+    max-width: 80%;
+  }
+  .banner_section{
+    min-height: 70vh;
+  }
+  .banner_section .carousel-item{
+    height: 90vh;
+  }
+}
+
+
+
+
+@media(max-width:1170px)  {
+
+  .header .navbar{
+    background-size:cover;
+    padding: 2rem;
+  }
+  .header_right .header span {
+    padding: 0.2rem 0.5rem ;
+  }
+
+}
